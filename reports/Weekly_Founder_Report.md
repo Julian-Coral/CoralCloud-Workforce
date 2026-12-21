@@ -1,6 +1,6 @@
 ## Weekly Founder Report
 **Period:** {{WEEK_RANGE}}  
-**Generated:** Mon Dec 14 22:03:11 UTC 2026
+**Generated:** Mon Dec 21 12:43:39 UTC 2026
 
 ### Highlights
 -

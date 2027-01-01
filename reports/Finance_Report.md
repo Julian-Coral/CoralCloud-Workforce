@@ -1,5 +1,5 @@
 ## Weekly Finance Summary
-**Generated:** Fri Dec 25 19:30:29 UTC 2026
+**Generated:** Fri Jan  1 21:06:14 UTC 2027
 
 **Runway:** {{RUNWAY_MONTHS}} months  
 **Revenue (This Week):** {{REVENUE}}  
